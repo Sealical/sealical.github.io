@@ -2,7 +2,7 @@
 
 Published at https://sealical.github.io/cineagi/.
 
-This is a static HTML page. Serve the repository root with `python3 -m http.server 8766` and open `/cineagi/`. Shared presentation and interactions for the two ICME projects live in `../project-assets/research.css` and `../project-assets/research.js`.
+This is a static HTML page. Serve the repository root with `python3 -m http.server 8766` and open `/cineagi/`. Styles, fonts, and the small script are shared by the whole site in `../assets/site.css`, `../assets/fonts/`, and `../assets/site.js`.
 
 ## Authoritative content and authorship
 
@@ -34,4 +34,4 @@ Images retain their original aspect ratios; `*-full.webp` keeps the original pix
 - Runtime is 11.3 minutes per 5.375-second scene on an A100 in the reported setting. Do not imply real-time or demonstrated feature-length production.
 - Update authors, affiliations, scholarly metadata, JSON-LD, BibTeX, and paper links together if the manuscript changes.
 
-Tabs support arrow keys, Home, and End. Enlarged figures support Escape and return focus to their opener. All content remains available without JavaScript; PDFs, images, result files, and the `.bib` file remain ordinary links. No third-party runtime, external font service, analytics, or inference endpoint is required.
+The page has no tabs, filters, or pop-up viewers. Every table and figure is visible on load and each figure links to its full-size file. Without JavaScript only the Copy button for BibTeX is unavailable. No external fonts, analytics, or frameworks are loaded.

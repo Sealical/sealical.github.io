@@ -7,8 +7,7 @@ This is a static research project page. Serve the repository root with `python3 
 ## Content
 
 - `index.html`: authors, abstract, benchmark description, evaluation protocol with physical-assertion examples, method, simulation comparisons, experimental analysis, and BibTeX.
-- `project.css`: responsive layouts and typography. Fonts are shared with the personal homepage and served locally.
-- `project.js`: accessible simulation and experiment tabs, comparison playback, table sorting, and citation copying. All videos, results, and paper links remain accessible without JavaScript.
+- `../assets/site.css` and `../assets/site.js`: the stylesheet and script shared by the whole site. The script copies the citation and plays the comparison clips while they are on screen. Without it the clips keep their native controls.
 - `assets/physcodebench.pdf`: 30-page single-column revised preprint with the technical appendix and updated twelve-author list, using the first arXiv version's LNCS layout.
 - `assets/results.json` and `assets/results.csv`: values transcribed from Table 1 of the revised manuscript. Keep these files and the HTML table together when updating results.
 - `assets/analysis.json`: domain, difficulty, ablation, cross-engine, conservation, and human-evaluation tables extracted from the main paper and appendix. The page displays selected comparisons with the associated evaluation setting.
@@ -26,7 +25,7 @@ All figures and simulation videos are supplied by the authors. Scientific figure
 | `smrf.webp`        | `fig4.png`         |
 | `qualitative.webp` | `fig5.png`         |
 
-Cloth, rain, and duck comparisons use the original qualitative simulation outputs. Video descriptions provide text alternatives for these silent clips. The full-resolution overview is shared with the homepage. The favicon and social sharing image use original site typography and geometry.
+Cloth, rain, and duck comparisons use the original qualitative simulation outputs. Video descriptions provide text alternatives for these silent clips. The full-resolution overview is shared with the homepage. `assets/og.jpg` is the overview figure resized for link previews.
 
 ## Evaluation conventions
 

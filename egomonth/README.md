@@ -2,7 +2,7 @@
 
 Published at https://sealical.github.io/egomonth/.
 
-The page is plain HTML with self-hosted fonts and paper assets. Serve the repository root using `python3 -m http.server 8766`, then visit `/egomonth/`. Shared navigation, tabs, figure enlargement, and citation copying use `../project-assets/research.css` and `research.js`. The EgoMonth theme and result selector live in `assets/page.css` and `assets/page.js`; existing project files are unchanged.
+The page is plain HTML with self-hosted fonts and paper assets. Serve the repository root using `python3 -m http.server 8766`, then visit `/egomonth/`. Styles, fonts, and the small script are shared by the whole site in `../assets/site.css`, `../assets/fonts/`, and `../assets/site.js`.
 
 ## Authoritative version
 
@@ -29,11 +29,11 @@ Keep visible authors, scholarly metadata, JSON-LD, BibTeX, and `authors.json` in
 | `task-distribution` | `task_distribution_final.png` | Figure 3(b) |
 | `activity-distribution` | `sunburst_activity_new.png` | Figure 4 |
 
-Images preserve the complete original figure, frame order, and aspect ratio. Transparency is composited on white. Standard WebPs fit within 2,000 pixels; `*-full.webp` retains original dimensions. The site contains paper stills, not video playback or model inference. No research imagery is synthesized. `social-preview.png` renders a site-designed HTML sharing card with the original overview figure. Provenance and source hashes are in `assets/sources.json`.
+Images preserve the complete original figure, frame order, and aspect ratio. Transparency is composited on white. Standard WebPs fit within 2,000 pixels; `*-full.webp` retains original dimensions. The site contains paper stills, not video playback or model inference. No research imagery is synthesized. `assets/og.jpg` is the overview figure resized for link previews. Provenance and source hashes are in `assets/sources.json`.
 
 ## Results and interactions
 
-`assets/results.json` contains all 16 metric rows from Table 3 for the 12 models and human reference, including frame/parameter configurations. It is mirrored in the full HTML table, downloadable CSV, and embedded JSON that powers the metric selector. The initial macro-average chart is server-rendered HTML and remains visible without JavaScript. Update all these representations together. All tabs and full tables remain available without JavaScript.
+`assets/results.json` contains all 16 metric rows from Table 3 for the 12 models and human reference, including frame/parameter configurations. The page shows it twice: a summary table of the macro and micro averages per model, and the full per-task table. Both are plain HTML. Update the JSON, the CSV, and both tables together.
 
 - Accuracy is higher-is-better. The random-chance reference is 25% for four-option questions.
 - Avg and Acc are the aggregate rows **as reported in the paper**, not recalculated from rounded task values.
@@ -47,4 +47,4 @@ The page does not invent a code repository or public dataset download. Research 
 
 ## Validation
 
-Before publication, compare results independently with the TeX tables, verify author roles against the PDF, and check all asset/fragment links. Browser checks cover 320–1920 px, all result metrics and tabs, native select keyboard interaction, menu behavior, full-table scrolling, modal focus, citation copying, reduced motion, and a no-JavaScript fallback. Avoid changing shared project assets unless those changes are also needed by the existing projects.
+Before publication, compare results independently with the TeX tables, verify author roles against the PDF, and check all asset/fragment links. Check the page at phone and desktop widths, including sideways scrolling of the per-task table and the Copy button for BibTeX.

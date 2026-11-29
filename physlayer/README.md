@@ -2,7 +2,7 @@
 
 Published at https://sealical.github.io/physlayer/.
 
-This is a static HTML page. Serve the repository root with `python3 -m http.server 8766` and open `/physlayer/`. Shared presentation and interactions for the two ICME projects live in `../project-assets/research.css` and `../project-assets/research.js`. Existing PhysCodeBench and ST-Mem pages have their own assets and are unaffected.
+This is a static HTML page. Serve the repository root with `python3 -m http.server 8766` and open `/physlayer/`. Styles, fonts, and the small script are shared by the whole site in `../assets/site.css`, `../assets/fonts/`, and `../assets/site.js`.
 
 ## Authoritative content
 
@@ -18,7 +18,7 @@ The title, author order, and ICME 2026 acceptance were checked against https://a
 | `framework` | `mm_framework_v2.png`, Figure 2 |
 | `comparison` | `mm_qualitative_v2.png`, Figure 3 |
 
-The four example panels use rectangular crops from Figure 1: one input and four generated temporal samples each. These are paper stills, not embedded videos. Original frame order and aspect ratios are retained. Every complete figure can be enlarged; `*-full.webp` keeps the source pixel dimensions. Transparent source images are composited onto white before WebP encoding so black labels remain legible. Crop coordinates and original source hashes are in `assets/sources.json`. `social-preview.png` is a screenshot of a site-styled sharing card using these same frames, with no generated scientific imagery.
+The four example panels use rectangular crops from Figure 1: one input and four generated temporal samples each. These are paper stills, not embedded videos. Original frame order and aspect ratios are retained. Every complete figure can be enlarged; `*-full.webp` keeps the source pixel dimensions. Transparent source images are composited onto white before WebP encoding so black labels remain legible. Crop coordinates and original source hashes are in `assets/sources.json`. `assets/og.jpg` is the overview figure resized for link previews.
 
 ## Results and maintenance
 
@@ -28,4 +28,4 @@ The four example panels use rectangular crops from Figure 1: one input and four 
 - Runtime is 100–105 seconds after initialization on an A6000 for 16 sampled output frames; 160 simulator steps at 30 Hz are distinct from output-frame sampling.
 - Update visible authors, scholarly metadata, JSON-LD, BibTeX, and the PDF together if authorship changes.
 
-Keyboard users can switch tabs with arrow keys, Home, and End, close enlarged figures with Escape, and scroll result tables. Without JavaScript, all example/result panels are visible and image/PDF/BibTeX downloads still work. No external fonts, analytics, framework, or model inference are required.
+The page has no tabs, filters, or pop-up viewers. Every table and figure is visible on load and each figure links to its full-size file. Without JavaScript only the Copy button for BibTeX is unavailable. No external fonts, analytics, or frameworks are loaded.
